@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tracking Pengiriman | SITTA Bahan Ajar</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="logo">
+        <img
+          src="assets/Logo_UT.png"
+          alt="Logo UT"
+          onerror="this.src = 'https://via.placeholder.com/50?text=UT'"
+        />
+        <div>
+          <h1>Tracking Bahan Ajar</h1>
+          <p class="subtitle">Lacak status pengiriman bahan ajar Anda</p>
+        </div>
+      </div>
+      <nav>
+        <a href="Dashboard.html" class="nav-link">← Kembali ke Dashboard</a>
+      </nav>
+    </header>
+    <div class="container">
+      <section class="tracking-card card">
+        <h3>Cari Nomor Delivery Order</h3>
+        <p style="margin-bottom: 12px; font-size: 0.9rem; opacity: 0.7">
+          Masukkan nomor DO Anda untuk melihat status perjalanan bahan ajar.
+        </p>
+        <div class="tracking-input-group">
+          <input
+            type="text"
+            id="doNumber"
+            placeholder="Masukkan Nomor DO (Contoh: 2023001234)"
+          />
+          <button id="cariBtn" class="btn">🔍 Cari Status</button>
+        </div>
+      </section>
+      <section
+        id="resultTracking"
+        class="result-card card"
+        style="display: none"
+      ></section>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Universitas Terbuka - SITTA Bahan Ajar</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/Tracking.js"></script>
+  </body>
+</html>

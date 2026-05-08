@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stok Bahan Ajar | SITTA Bahan Ajar</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="logo">
+        <img
+          src="assets/Logo_UT.png"
+          alt="Logo UT"
+          onerror="this.src = 'https://via.placeholder.com/50?text=UT'"
+        />
+        <div>
+          <h1>Ketersediaan Bahan Ajar</h1>
+          <p class="subtitle">Manajemen ketersediaan buku & modul</p>
+        </div>
+      </div>
+      <nav><a href="Dashboard.html" class="nav-link">← Kembali ke Dashboard</a></nav>
+    </header>
+    <div class="container">
+      <div class="card">
+        <button id="tambahStokBtn">➕ Tambah Baris Stok Baru</button>
+      </div>
+      <div class="card">
+        <table id="stokTable">
+          <thead>
+            <tr>
+              <th>Cover</th>
+              <th>Kode Lokasi</th>
+              <th>Kode Barang</th>
+              <th>Nama Barang</th>
+              <th>Jenis</th>
+              <th>Edisi</th>
+              <th>Stok</th>
+            </tr>
+          </thead>
+          <tbody id="stokBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Modal Tambah Stok -->
+    <div id="modalTambah" class="modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h3>Tambah Data Stok Bahan Ajar</h3>
+        <form id="formTambahStok">
+          <label>Kode Lokasi</label
+          ><input type="text" id="kodeLokasi" required />
+          <label>Kode Barang</label
+          ><input type="text" id="kodeBarang" required />
+          <label>Nama Barang</label
+          ><input type="text" id="namaBarang" required />
+          <label>Jenis Barang</label
+          ><input type="text" id="jenisBarang" value="BMP" required />
+          <label>Edisi</label><input type="text" id="edisi" required />
+          <label>Stok</label><input type="number" id="stok" required />
+          <label>Cover (URL gambar)</label
+          ><input
+            type="text"
+            id="coverUrl"
+            placeholder="../img/nama_file.jpg"
+          />
+          <button type="submit">Simpan Baru</button>
+        </form>
+      </div>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Universitas Terbuka - SITTA Bahan Ajar</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/Stok.js"></script>
+  </body>
+</html>

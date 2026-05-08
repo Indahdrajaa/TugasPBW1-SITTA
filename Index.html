@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | SITTA Bahan Ajar</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="page-login-center">
+      <div class="container" style="max-width: 480px">
+        <div class="card">
+          <div style="text-align: center; margin-bottom: 24px">
+            <img
+              src="assets/logo_ut.png"
+              alt="Logo UT"
+              class="login-logo"
+              onerror="this.src = 'https://via.placeholder.com/160?text=UT'"
+            />
+            <h2>SITTA - UT</h2>
+            <p>Sistem Pemesanan Bahan Ajar</p>
+          </div>
+          <form id="loginForm">
+            <label>Email:</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="contoh@ut.ac.id"
+              required
+            />
+            <label>Password:</label>
+            <input
+              type="password"
+              id="password"
+              placeholder="********"
+              required
+            />
+            <button type="submit" style="width: 100%">Login</button>
+          </form>
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              margin-top: 20px;
+            "
+          >
+            <button type="button" id="lupaBtn" class="btn-outline">
+              Lupa Password
+            </button>
+            <button type="button" id="daftarBtn" class="btn-outline">
+              Daftar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal Lupa Password & Daftar -->
+    <div id="modalLupa" class="modal">
+      <div class="modal-content">
+        <span class="close-modal" id="closeLupa">&times;</span>
+        <h3>🔐 Lupa Password</h3>
+        <p>
+          Silakan hubungi admin UT melalui email:
+          <strong>help@ut.ac.id</strong> atau call center 0804-1-UT-UT.
+        </p>
+      </div>
+    </div>
+    <div id="modalDaftar" class="modal">
+      <div class="modal-content">
+        <span class="close-modal" id="closeDaftar">&times;</span>
+        <h3>📝 Pendaftaran Akun</h3>
+        <p>
+          Pendaftaran hanya dilakukan oleh admin pusat. Silakan hubungi UPBJJ
+          setempat untuk mendapatkan akun resmi.
+        </p>
+      </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/login.js"></script>
+  </body>
+</html>

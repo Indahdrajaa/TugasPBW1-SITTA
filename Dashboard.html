@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | SITTA Bahan Ajar</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- HEADER dengan logo + navigasi utama + logout  -->
+    <header class="main-header">
+      <div class="logo-area">
+        <img
+          src="assets/logo_ut.png"
+          alt="Logo UT"
+          onerror="this.src = 'https://via.placeholder.com/50?text=UT'"
+        />
+        <div>
+          <h1>SITTA</h1>
+          <p>Bahan Ajar Universitas Terbuka</p>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="Stok.html" class="nav-link">📖 Informasi Bahan Ajar</a>
+        <a href="Tracking.html" class="nav-link">📦 Tracking Pengiriman</a>
+        <div class="dropdown">
+          <button class="dropbtn">📊 Laporan ▼</button>
+          <div class="dropdown-content">
+            <a href="#" id="monitoringLink"
+              >📈 Monitoring Progress DO Bahan Ajar</a
+            >
+            <a href="#" id="rekapLink">📊 Rekap Bahan Ajar</a>
+          </div>
+        </div>
+        <a href="#" id="historiLink" class="nav-link"
+          >📜 Histori Transaksi Bahan Ajar</a
+        >
+      </nav>
+      <button id="logoutBtn" class="logout-btn">🚪 Logout</button>
+    </header>
+
+    <div class="container">
+      <!-- Greeting Card -->
+      <div class="card" id="greetingCard">
+        <h2 id="greetingText">Memuat salam...</h2>
+        <p>Selamat datang di dashboard pemesanan bahan ajar.</p>
+      </div>
+
+      <!-- Panel dinamis untuk menampilkan Laporan & Histori -->
+      <div id="dynamicPanel" class="card" style="display: none; animation: fadeIn 0.4s ease;">
+        <h2 id="panelTitle" style="color: var(--coklat-utama); border-bottom: 2px solid var(--coklat-sangat-muda); padding-bottom: 12px; margin-bottom: 20px;"></h2>
+        <div id="panelContent"></div>
+        <div style="text-align: right; margin-top: 20px;">
+          <button id="closePanel" class="btn">Tutup Panel</button>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Universitas Terbuka - SITTA Bahan Ajar</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/Dashboard.js"></script>
+  </body>
+</html>
+</html>
